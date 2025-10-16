@@ -36,7 +36,7 @@ const Main = () => {
             {selectedTutorial.title}
           </h2>
           <p className="text-gray-600 mb-4">{selectedTutorial.description}</p>
-          <pre className="bg-gray-100 p-3 rounded-md text-sm text-left overflow-x-auto">
+          <pre className="bg-gray-100 p-3 rounded-md text-sm text-center overflow-x-auto">
             {selectedTutorial.content}
           </pre>
         </div>
